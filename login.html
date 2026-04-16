@@ -2,37 +2,56 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Tu Seguro - Login</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEGURPRO - Iniciar Sesión</title>
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
+
+
     <header>
-        <div class="logo-placeholder">LOGO</div>
-        <h1>TU SEGURO</h1>
+        <div id="img_log">
+            <img src="imagenes/img_log.jpg" alt="No encontrado">
+            <h1>SEGURPRO</h1>
+        </div>
         <nav>
-            <a href="index.html">INICIO</a>
-            <a href="galeria.html">GALERIA</a>
+            <ul>
+                <li><a href="login.html">INICIAR SESIÓN</a></li>
+                <li><a href="galeria.html">GALERÍA</a></li>
+            </ul>
         </nav>
     </header>
 
-    <div class="main-banner">IMAGEN PRINCIPAL</div>
+    <section class="banner">
+        <img src="imagenes/img_prin.jpg" alt="No encontrado" class="img-full">
+    </section>
 
-    <main class="content-container" style="text-align: center;">
-        <div style="border: 2px dashed #000; display: inline-block; padding: 40px; width: 300px;">
-            <h2>INICIAR SESIÓN</h2>
-            <form>
-                <p align="left">Email</p>
-                <input type="email" style="width: 100%; height: 30px; border: 2px solid #000;">
-                <p align="left">Password</p>
-                <input type="password" style="width: 100%; height: 30px; border: 2px solid #000;">
-                <br><br>
-                <button type="submit" style="background: #ccc; padding: 10px 30px; border: 2px solid #000; border-radius: 10px; cursor: pointer;">Login</button>
-            </form>
+    
+    <main class="contenedor-login">
+        <div class="marco-login">
+            <div class="login-box">
+                <h2>INICIAR SESIÓN</h2>
+
+                <form>
+                    <label>Email</label>
+                    <input type="text" class="campo" placeholder="usuario@segurpro.cl">
+
+                    <label>Password</label>
+                    <input type="password" class="campo">
+
+                    <button type="button" class="btn-login"
+                        onclick="window.location.href='index.html'">
+                        Login
+                    </button>
+                </form>
+            </div>
         </div>
     </main>
 
+    <!-- PIE DE PÁGINA -->
     <footer>
-        DESARROLLADOR(A): ANTONIA BELÉN QUIJADA CERDA
+        <p>DESARROLLADORA: ANTONIA BELÉN QUIJADA CERDA</p>
     </footer>
+
 </body>
 </html>
