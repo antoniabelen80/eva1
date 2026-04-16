@@ -2,35 +2,98 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Tu Seguro - Galería</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEGURPRO - Galería</title>
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
+
     <header>
-        <div class="logo-placeholder">LOGO</div>
-        <h1>TU SEGURO</h1>
+        <div id="img_log">
+            <img src="imagenes/img_log.jpg" alt="No encontrado">
+            <h1>SEGURPRO</h1>
+        </div>
         <nav>
-            <a href="index.html">INICIO</a>
-            <a href="login.html">INICIAR SESION</a>
+            <ul>
+                <li><a href="login.html">INICIAR SESIÓN</a></li>
+                <li><a href="galeria.html">GALERÍA</a></li>
+            </ul>
         </nav>
     </header>
 
-    <div class="main-banner">IMAGEN PRINCIPAL</div>
+    <section class="banner-seguros">
+        <img src="imagenes/img_prin.jpg" alt="No encontrado" class="img-full">
+    </section>
 
-    <main class="content-container">
-        <div class="gallery-grid">
-            <div class="product-card">
-                <p>Producto: Seguro Automotriz</p>
-                <p>Precio: $45.000</p>
-                <div class="product-img">IMAGEN</div>
-                <p>Cantidad: <input type="number" min="1" style="width: 40px;"></p>
-                <div style="border: 1px solid #000; padding: 5px;">Cobertura total contra daños y robos.</div>
+    <main class="contenedor-seguros">
+        <div class="galeria-seguros">
+
+            <div class="tarjeta-seguro">
+                <p><strong>Producto:</strong> Seguro Automotriz</p>
+                <p><strong>Precio:</strong> $45.000</p>
+                <img src="imagenes/img_car.jpg" alt="No encontrado" class="imagen-seguro">
+                <p>Cantidad: <input type="number" min="1" class="cantidad-seguro"></p>
+                <div class="descripcion-seguro">
+                    Cobertura contra accidentes y robos.
+                </div>
             </div>
+
+            <div class="tarjeta-seguro">
+                <p><strong>Producto:</strong> Seguro de Hogar</p>
+                <p><strong>Precio:</strong> $30.000</p>
+                <img src="imagenes/img_hog.jpg" alt="No encontrado" class="imagen-seguro">
+                <p>Cantidad: <input type="number" min="1" class="cantidad-seguro"></p>
+                <div class="descripcion-seguro">
+                    Protección ante incendios y desastres naturales.
+                </div>
             </div>
+
+            <div class="tarjeta-seguro">
+                <p><strong>Producto:</strong> Seguro de Salud</p>
+                <p><strong>Precio:</strong> $35.000</p>
+                <img src="imagenes/img_salu.jpg" alt="No encontrado" class="imagen-seguro">
+                <p>Cantidad: <input type="number" min="1" class="cantidad-seguro"></p>
+                <div class="descripcion-seguro">
+                    Cobertura médica y hospitalaria integral.
+                </div>
+            </div>
+
+            <div class="tarjeta-seguro">
+                <p><strong>Producto:</strong> Seguro de Viaje</p>
+                <p><strong>Precio:</strong> $20.000</p>
+                <img src="imagenes/img_trav.jpg" alt="No encontrado" class="imagen-seguro">
+                <p>Cantidad: <input type="number" min="1" class="cantidad-seguro"></p>
+                <div class="descripcion-seguro">
+                    Protección ante imprevistos en tus viajes.
+                </div>
+            </div>
+
+            <div class="tarjeta-seguro">
+                <p><strong>Producto:</strong> Seguro de Trabajo</p>
+                <p><strong>Precio:</strong> $40.000</p>
+                <img src="imagenes/img_trab.jpg" alt="No encontrado" class="imagen-seguro">
+                <p>Cantidad: <input type="number" min="1" class="cantidad-seguro"></p>
+                <div class="descripcion-seguro">
+                    Protección frente a accidentes laborales.
+                </div>
+            </div>
+
+            <div class="tarjeta-seguro">
+                <p><strong>Producto:</strong> Seguro de Vida</p>
+                <p><strong>Precio:</strong> $25.000</p>
+                <img src="imagenes/img_vida.jpg" alt="No encontrado" class="imagen-seguro">
+                <p>Cantidad: <input type="number" min="1" class="cantidad-seguro"></p>
+                <div class="descripcion-seguro">
+                    Respaldo económico para tu familia.
+                </div>
+            </div>
+
+        </div>
     </main>
 
     <footer>
-        DESARROLLADOR(A): ANTONIA BELÉN QUIJADA CERDA
+        <p>DESARROLLADORA: ANTONIA BELÉN QUIJADA CERDA</p>
     </footer>
+
 </body>
 </html>
